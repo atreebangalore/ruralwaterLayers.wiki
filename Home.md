@@ -1,1 +1,1 @@
-# This repository contains scripts to import and/or pre-process the layers required for the Rural Water Security Plugin.
+This repository contains scripts to import and/or pre-process the layers required for the Rural Water Security Plugin.
