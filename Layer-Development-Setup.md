@@ -46,3 +46,11 @@ Clone atreebangalore/ruralwaterlayers repository inside 'Code' dir using
 While executing scripts, the scripts will point to atree hence rename the ruralwaterlayers to atree
 
 `mv ruralwaterLayers atree`
+
+## Install Jupyter lab
+
+In order to run the scripts, Jupyterlab needs to be installed. JupyterLab is the latest web-based interactive development environment for notebooks, code, and data. Run the given command using anaconda prompt to install JupyterLab.
+
+`conda install -c conda-forge jupyterlab`
+
+### We are ready to go!!
