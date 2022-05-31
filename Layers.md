@@ -2,3 +2,11 @@ The cloned repository atree includes various layers scripts which are to be run 
 > equity
 
 > evapotranspiration
+
+> groundwater
+
+> rainfall
+
+> stats
+
+> surfaceWater
