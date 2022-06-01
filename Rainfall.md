@@ -1,3 +1,9 @@
+## Rainfall scripts
+
+What each script performs is as follows:
+![rainfall](https://user-images.githubusercontent.com/94048268/171434673-5bb18814-42d3-4e04-bcbf-436887186c8a.png)
+
+
 ## tif.py
 
 ![tif](https://user-images.githubusercontent.com/94048268/171217067-5882117d-1d06-4fe9-8e27-44b419f09fbd.png)
@@ -12,3 +18,7 @@ Tif is a local module which returns a dictionary and that dictionary has three k
 To open a new terminal, click the + button in the file browser and select the terminal in the new Launcher tab. Open the folder in which the .py files are stored. The scripts downloads Gridded data for Precipitation or Max Temp or Min Temp provided by the Indian Meteorological Department (IMD). The output gets stored in {Home Dir}/Data/imd.
 
 `Code/atree/scripts/rainfall> python IMDHistoricalGrid.py [type] [start_yr] [end_yr]`
+
+
+## IMDHistoricalGrid2Tif.py
+
