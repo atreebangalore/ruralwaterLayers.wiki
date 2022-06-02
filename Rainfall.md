@@ -22,3 +22,14 @@ To open a new terminal, click the + button in the file browser and select the te
 
 ## IMDHistoricalGrid2Tif.py
 
+![imdhistGRID2TIF](https://user-images.githubusercontent.com/94048268/171653006-1b0c01ca-845e-4c17-98df-66ff55166995.png)
+
+This script allows us to convert the existing grid files into the tiff format which can be analyzed using GIS softwares such as QGIS, ArcGIS.
+
+`Code/atree/scripts/rainfall> python IMDHistoricalGrid2Tif.py [type] [start_yr] [end_yr]`
+
+**Output**
+
+![qgisRaintif](https://user-images.githubusercontent.com/94048268/171655788-cda46536-217f-4117-ab62-a412f7640345.png)
+
+We will use QGIS for visualization.
