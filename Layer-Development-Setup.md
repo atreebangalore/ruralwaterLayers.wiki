@@ -32,9 +32,9 @@ Create "Code" and "Data" directories in your Home folder
 
 
 ## Install Git (Git Bash will be installed too)
-[Git](https://git-scm.com/downloads)
+Download [Git](https://git-scm.com/downloads)
 
-**Open Git Bash**
+Open Git Bash from your Start Menu (later we will use git using Jupyter Lab)
 
 The default location will be Home Directory, to enter into the 'Code' directory run the command
 
