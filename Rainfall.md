@@ -19,17 +19,12 @@ To open a new terminal, click the + button in the file browser and select the te
 
 `Code/atree/scripts/rainfall> python IMDHistoricalGrid.py [type] [start_yr] [end_yr]`
 
-Output for an annual imagery is as follows:
-
-![qgisRain2020tif](https://user-images.githubusercontent.com/94048268/171815141-f7d3ee9b-1217-46fc-ae1d-4f50a7b9ca4c.png)
-
 
 ## IMDHistoricalGrid2Tif.py
 
 ![imdhistGRID2TIF](https://user-images.githubusercontent.com/94048268/171653006-1b0c01ca-845e-4c17-98df-66ff55166995.png)
 
-This script allows us to convert the existing grid files ('rain','tmax' or 'tmin') into the tiff format and puts each in their respective sub-folders The tiffs can be then analyzed using GIS softwares such as QGIS or ArcGIS. 
-
+Information is passed into the function read_convert_write with arguments var_type i.e. rain or tmin or tmax, year (int) year of the IMD grid data, input_folder is location of grid data, output_filepath is location for output tif imagery. This function splits every day data in gridded format into bands of tif imagery using the imdlib module. This script allows us to convert the existing grid files ('rain','tmax' or 'tmin') into the tiff format and puts each in their respective sub-folders. The var_type, start_yr and end_yr inputs are the same as in the previous script. The tiffs can be then analyzed using GIS softwares such as QGIS or ArcGIS. The output below shows annual precipitation imagery for the year 2020.
 
 `Code/atree/scripts/rainfall> python IMDHistoricalGrid2Tif.py [type] [start_yr] [end_yr]`
 
@@ -37,4 +32,8 @@ This script allows us to convert the existing grid files ('rain','tmax' or 'tmin
 
 ![qgisRain2020tif](https://user-images.githubusercontent.com/94048268/171815141-f7d3ee9b-1217-46fc-ae1d-4f50a7b9ca4c.png)
 
-We will use QGIS for visualization.
+
+## IMDHistoricalTif2Daily.py
+
+![imdhistGRID2TIFdaily](https://user-images.githubusercontent.com/94048268/171841006-915b4c04-1b93-401e-9c97-b0f3fe349b6d.PNG)
+
