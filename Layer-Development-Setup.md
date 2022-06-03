@@ -1,31 +1,31 @@
-To run the scripts setting up the Python 3.7 environment using Miniconda.
+To run the scripts set up a Python 3.7 virtual environment using Miniconda (or any other IDE of your choice).
+<br>The steps below are for a Miniconda setup in Windows
 
 ## Install Miniconda for Python version 3.7
 [Miniconda 3](https://docs.conda.io/en/latest/miniconda.html)
 
-## Open Anaconda Prompt (miniconda3) and create a virtual environment
+## Create a virtual environment
+Open the Anaconda prompt from your start menu
 
 Run these commands in Anaconda prompt
 
 `conda create --name py37 python=3.7`
 
-`activate py37`
+`conda activate py37`
 
-refer [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
+refer [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf) for help with additional conda commands.
 
-**Home directories for different OS**
+## Create Code and Data directories
 
+Create Code and Data directories in your Home folder
+
+### Home folder
 * windows: C:\Users\USERNAME
 
 * mac: /Users/USERNAME
 
 * linux: /home/USERNAME
 
-**Create directory named 'Code' and 'Data' in Home Directory using (Anaconda prompt)**
-
-`mkdir Code`
-
-`mkdir Data`
 
 ## Install Git (Git Bash will be installed too)
 [Git](https://git-scm.com/downloads)
