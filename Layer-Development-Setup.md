@@ -13,18 +13,22 @@ Run these commands in Anaconda prompt
 
 `conda activate py37`
 
+after entering your virtual environment install the Jupyter Lab IDE with
+
+`conda install -c conda-forge jupyterlab`
+
 refer [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf) for help with additional conda commands.
 
-## Create Code and Data directories
+## Create "Code" and "Data" directories
 
-Create Code and Data directories in your Home folder
+Create "Code" and "Data" directories in your Home folder
 
 ### Home folder
-* windows: C:\Users\USERNAME
+* windows: C:\Users\[USERNAME]
 
-* mac: /Users/USERNAME
+* mac: /Users/[USERNAME]
 
-* linux: /home/USERNAME
+* linux: /home/[USERNAME]
 
 
 ## Install Git (Git Bash will be installed too)
@@ -44,10 +48,5 @@ While executing scripts, the scripts will point to atree hence rename the ruralw
 
 `mv ruralwaterLayers atree`
 
-## Install Jupyter lab
-
-In order to run the scripts, Jupyterlab needs to be installed. JupyterLab is the latest web-based interactive development environment for notebooks, code, and data. Run the given command using anaconda prompt to install JupyterLab.
-
-`conda install -c conda-forge jupyterlab`
 
 ### We are ready to go!!
