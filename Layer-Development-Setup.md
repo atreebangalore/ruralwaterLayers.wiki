@@ -44,9 +44,7 @@ Clone atreebangalore/ruralwaterlayers repository inside 'Code' dir using
 
 `git clone https://github.com/atreebangalore/ruralwaterLayers.git`
 
-While executing scripts, the scripts will point to atree hence rename the ruralwaterlayers to atree
-
-`mv ruralwaterLayers atree`
+The scripts expect a folder named `atree` inside `Code`, hence rename the `ruralwaterlayers` folder to `atree`
 
 
 ### We are ready to go!!
