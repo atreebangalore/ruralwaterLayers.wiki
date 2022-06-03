@@ -37,4 +37,11 @@ Information is passed into the function read_convert_write with arguments var_ty
 
 ![imdhistGRID2TIFdaily](https://user-images.githubusercontent.com/94048268/171841006-915b4c04-1b93-401e-9c97-b0f3fe349b6d.PNG)
 
-The script splits the annual imagery bands into individual daily imagery. Function write_band creates a separate tif image for each band's data, arguments are output_filepath for the location of the output tif file, var_type as rain, tmax or tmin, band is the individual day band, height and width of tif image. The other function split_annual_tif splits the annual tif into seperate daily bands and calls write_band to write the daily band into tif imagery with the same arguments as in the previous script i.e. var_type, start_yr and end_yr. At last when called the main function it will split the annual image into daily images. 
+The script splits the annual imagery bands into individual daily imagery. Function write_band creates a separate tif image for each band's data, arguments are output_filepath for the location of the output tif file, var_type as rain, tmax or tmin, band is the individual day band, height and width of tif image. The other function split_annual_tif splits the annual tif into seperate daily bands and calls write_band to write the daily band into tif imagery with the same arguments as in the previous script i.e. var_type, start_yr and end_yr. At last when called the main function it will split the annual image into daily images. In the output image, band 1 (grey) image 20200101 shows the higher DN (digital number) value as dark blue.
+
+**Output**
+
+![qgisRaintif](https://user-images.githubusercontent.com/94048268/171913392-e47e3bba-5b15-4dd3-b8c6-205a18914383.png)
+
+
+## 
