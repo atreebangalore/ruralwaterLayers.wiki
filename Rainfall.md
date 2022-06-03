@@ -1,7 +1,7 @@
 ## Rainfall scripts
 
 What each script performs is as follows:
-![rainfall](https://user-images.githubusercontent.com/94048268/171434673-5bb18814-42d3-4e04-bcbf-436887186c8a.png)
+![rainfall](https://user-images.githubusercontent.com/94048268/171813236-4d44c55f-be79-40f0-b552-f49ecebb2c76.png)
 
 
 ## tif.py
@@ -15,7 +15,7 @@ Tif is a local module which returns a dictionary and that dictionary has three k
 
 ![imdhistGRID](https://user-images.githubusercontent.com/94048268/171225301-ef33e2ab-3439-48e6-854e-e32052026a55.png)
 
-To open a new terminal, click the + button in the file browser and select the terminal in the new Launcher tab. Open the folder in which the .py files are stored. The scripts downloads Gridded data for Precipitation or Max Temp or Min Temp provided by the Indian Meteorological Department (IMD). The output gets stored in {Home Dir}/Data/imd.
+To open a new terminal, click the + button in the file browser and select the terminal in the new Launcher tab. Open the folder in which the .py files are stored. The scripts downloads Gridded data for Precipitation or Max Temp or Min Temp provided by the Indian Meteorological Department (IMD). The arguments in this script are var_type, start_yr and end_yr, an argument is a means to provide a function more information. Here variable type is string only i.e. it can be rain, tmin or tmax. start_yr is the initial year for which data needs to be downloaded followed by end_yr which is the last year with the recent data available. For the 'rain' data is available from 1901 to 2021 whereas for 'tmin' and 'tmax' 1951 to 2020. The output gets stored in {Home Dir}/Data/imd.
 
 `Code/atree/scripts/rainfall> python IMDHistoricalGrid.py [type] [start_yr] [end_yr]`
 
@@ -30,6 +30,6 @@ This script allows us to convert the existing grid files into the tiff format wh
 
 **Output**
 
-![qgisRaintif](https://user-images.githubusercontent.com/94048268/171655788-cda46536-217f-4117-ab62-a412f7640345.png)
+![qgisRain2020tif](https://user-images.githubusercontent.com/94048268/171815141-f7d3ee9b-1217-46fc-ae1d-4f50a7b9ca4c.png)
 
 We will use QGIS for visualization.
