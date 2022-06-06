@@ -48,3 +48,4 @@ The script splits the annual imagery bands into individual daily imagery. Functi
 
 ![GCP2GEE](https://user-images.githubusercontent.com/94048268/172186389-29139098-dca9-4fc5-bd4d-6bb7887759f7.png)
 
+It uploads the tif images from the Google Cloud Platform to GEE Assets for a specified year. It required Google Console Platform with created bucket which stores all the uploaded data from system.
