@@ -50,3 +50,5 @@ The script splits the annual imagery bands into individual daily imagery. Functi
 
 It uploads the tif images from the Google Cloud Platform to Google Earth Engine Assets for a specified year. This script requires gsutil and earthengine cli to be installed, authenticated and configured. It required Google Console Platform with created bucket which stores all the uploaded data from system. Create a new service account in GCP and generate a new JSON key. Ensure that gsutil is configured with a GCP bucket and has the required access for the authenticated user. GCP bucket should have public access. Earthengine cli should be authenticated with user having permissions to modify the GEE image collection. Here are some useful links:
 
+[Creating and managing service accounts ](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
+[Create and manage service account keys ](https://cloud.google.com/iam/docs/creating-managing-service-account-keys#:~:text=In%20the%20Cloud%20console%2C%20go%20to%20the%20Service%20accounts%20page.&text=Select%20a%20project.,Click%20the%20Keys%20tab.)
