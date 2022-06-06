@@ -59,3 +59,6 @@ Here are some useful links:
 
 [Authorizing the gcloud CLI ](https://cloud.google.com/sdk/docs/authorizing)
 
+One of the uploaded tiff image from the GCP to GEE.
+
+![GEEimg](https://user-images.githubusercontent.com/94048268/172190566-63227249-1f0c-4956-a387-7691c8a175e9.png)
