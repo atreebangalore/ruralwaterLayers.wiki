@@ -48,4 +48,5 @@ The script splits the annual imagery bands into individual daily imagery. Functi
 
 ![GCP2GEE](https://user-images.githubusercontent.com/94048268/172186389-29139098-dca9-4fc5-bd4d-6bb7887759f7.png)
 
-It uploads the tif images from the Google Cloud Platform to Google Earth Engine Assets for a specified year. This script requires gsutil and earthengine cli to be installed, authenticated and configured. It required Google Console Platform with created bucket which stores all the uploaded data from system. Create a new service account in GCP and generate a new JSON key. Ensure that gsutil is configured with a GCP bucket and has the required access for the authenticated user. 
+It uploads the tif images from the Google Cloud Platform to Google Earth Engine Assets for a specified year. This script requires gsutil and earthengine cli to be installed, authenticated and configured. It required Google Console Platform with created bucket which stores all the uploaded data from system. Create a new service account in GCP and generate a new JSON key. Ensure that gsutil is configured with a GCP bucket and has the required access for the authenticated user. GCP bucket should have public access. Earthengine cli should be authenticated with user having permissions to modify the GEE image collection. Here are some useful links:
+
