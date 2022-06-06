@@ -53,6 +53,7 @@ The script splits the annual imagery bands into individual daily imagery. Functi
 It uploads the tif images from the Google Cloud Platform to Google Earth Engine Assets for a specified year. This script requires gsutil and earthengine cli to be installed, authenticated and configured. It requires Google Console Platform with a new project and created bucket which stores all the uploaded data from system. Create a new service account in GCP and generate a new JSON key which should be saved in the system. Ensure that gsutil is configured with a GCP bucket and has the required access for the authenticated user. GCP bucket should have public access. Earthengine cli should be authenticated with user having permissions to modify the GEE image collection. After running the script it will upload all the files from GCP to GEE. Create a new folder and then the image collection for storing the images in GEE. Ex. if the collection for GEE collection (geecoll) is inside a folder, then the path should be entered (GEEfolderName/GEEcollectionName) 
 
 `Code/atree/scripts/rainfall> python IMDHistoricalGCP2GEE.py [year] [bucketname] [geeuser] [geecoll] [contd]`
+Note: contd is the last uploaded Image name for continuation (YYYYMMDD)
 
 Here are some useful links:
 
