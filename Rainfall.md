@@ -39,6 +39,8 @@ Information is passed into the function read_convert_write with arguments var_ty
 
 The script splits the annual imagery bands into individual daily imagery. Function write_band creates a separate tif image for each band's data, arguments are output_filepath for the location of the output tif file, var_type as rain, tmax or tmin, band is the individual day band, height and width of tif image. The other function split_annual_tif splits the annual tif into seperate daily bands and calls write_band to write the daily band into tif imagery with the same arguments as in the previous script i.e. var_type, start_yr and end_yr. At last when called the main function it will split the annual image into daily images. In the output image, band 1 (grey) image 20200101 shows the higher DN (digital number) value as dark blue.
 
+`Code/atree/scripts/rainfall> python IMDHistoricalTif2Daily.py [type] [start_yr] [end_yr]`
+
 **Output**
 
 ![qgisRaintif](https://user-images.githubusercontent.com/94048268/171913392-e47e3bba-5b15-4dd3-b8c6-205a18914383.png)
@@ -49,6 +51,9 @@ The script splits the annual imagery bands into individual daily imagery. Functi
 ![GCP2GEE](https://user-images.githubusercontent.com/94048268/172186389-29139098-dca9-4fc5-bd4d-6bb7887759f7.png)
 
 It uploads the tif images from the Google Cloud Platform to Google Earth Engine Assets for a specified year. This script requires gsutil and earthengine cli to be installed, authenticated and configured. It requires Google Console Platform with a new project and created bucket which stores all the uploaded data from system. Create a new service account in GCP and generate a new JSON key which should be saved in the system. Ensure that gsutil is configured with a GCP bucket and has the required access for the authenticated user. GCP bucket should have public access. Earthengine cli should be authenticated with user having permissions to modify the GEE image collection. After running the script it will upload all the files from GCP to GEE. Create a new folder and then the image collection for storing the images in GEE. Ex. if the collection for GEE collection (geecoll) is inside a folder, then the path should be entered (GEEfolderName/GEEcollectionName) 
+
+`Code/atree/scripts/rainfall> python IMDHistoricalGCP2GEE.py [year] [bucketname] [geeuser] [geecoll] [contd]`
+
 Here are some useful links:
 
 [Creating and managing service accounts ](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
@@ -59,6 +64,6 @@ Here are some useful links:
 
 [Authorizing the gcloud CLI ](https://cloud.google.com/sdk/docs/authorizing)
 
-One of the uploaded tiff image from the GCP to GEE.
 
 ![GEEimg](https://user-images.githubusercontent.com/94048268/172190566-63227249-1f0c-4956-a387-7691c8a175e9.png)
+One of the uploaded tiff image from the GCP to GEE.
