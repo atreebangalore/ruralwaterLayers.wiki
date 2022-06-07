@@ -90,4 +90,4 @@ Note: Wateryr is from June 1st of start_yr to May 31st of end_yr.
 
 ![rainPrecipitation](https://user-images.githubusercontent.com/94048268/172366121-da1aa9f9-73b0-49d9-a66d-6949d75ebb3a.png)
 
-This script requires daily IMD rain tif images in the output folder therefore sequential order of execution should be IMDHistoricalGrid.py - IMDHistoricalGrid2Tif.py - IMDHistoricalTif2Daily.py - effPrecipitation.py. 
+This script requires daily IMD rain tif images in the output folder therefore sequential order of execution should be IMDHistoricalGrid.py - IMDHistoricalGrid2Tif.py - IMDHistoricalTif2Daily.py - effPrecipitation.py. The Effective precipitation calculation from IMD Precipitation as per FAO ([IMD Precipitation FAO](https://www.fao.org/3/s2022e/s2022e08.htm)) . 
