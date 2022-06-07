@@ -75,4 +75,13 @@ One of the uploaded tiff image from the GCP to GEE.
 
 ![IMDdailysum_annual](https://user-images.githubusercontent.com/94048268/172359433-e77966e6-b8a9-4971-a238-ff327934315b.png)
 
-The script sums the input tiff daily IMD images into a single imagery which can be yearly, monthly, water year. For summing up the images it will require daily IMD Rainfall tif from IMDHistoricalTif2Daily.py script. 
+The script sums the input tiff daily IMD images into a single imagery which can be yearly, monthly, water year. For summing up the images it will require daily IMD Rainfall tif from IMDHistoricalTif2Daily.py script. The output below shows the two annual images for the year 2019 and 2020.
+
+`Code/atree/scripts/rainfall> python IMDHistoricalDailySum.py [type] [start_yr] [end_yr] [period]`
+
+Note: Wateryr is from June 1st of start_yr to May 31st of end_yr.
+
+**Output**
+
+![qgisSumrain](https://user-images.githubusercontent.com/94048268/172361075-d21c0a8d-2bd0-434e-a7aa-2af75b63dba5.png)
+
