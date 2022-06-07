@@ -99,3 +99,7 @@ This script requires daily IMD rain tif images in the output folder therefore se
 
 ![tempMean](https://user-images.githubusercontent.com/94048268/172373713-08682849-ccce-400e-b1cf-b15cd5d8898e.png)
 
+The script calculates mean Temperature from Daily IMD min and max Temperature tifs. It utilises the output of IMDHistoricalTif2Daily.py daily Temp 
+imagery, so it is mandatory to run the following for both 'tmin' and 'tmax' before executing this script i.e IMDHistoricalGrid.py - IMDHistoricalGrid2Tif.py - IMDHistoricalTif2Daily.py. It first calculates mean for the input imagery list and then save the sum data into tif file.
+
+`python Code/atree/scripts/rainfall> python IMDHistoricalMeanTemp.py [start_yr] [end_yr]`
