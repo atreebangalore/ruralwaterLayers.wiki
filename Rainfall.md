@@ -1,7 +1,7 @@
 ## Rainfall scripts
 
 What each script performs is as follows:
-![rainfall](https://user-images.githubusercontent.com/94048268/171813236-4d44c55f-be79-40f0-b552-f49ecebb2c76.png)
+![rainfall](https://user-images.githubusercontent.com/94048268/172371635-42cf9407-5b0c-4844-918c-10acb172efd5.png)
 
 
 ## tif.py
