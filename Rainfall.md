@@ -69,3 +69,10 @@ Here are some useful links:
 
 ![GEEimg](https://user-images.githubusercontent.com/94048268/172190566-63227249-1f0c-4956-a387-7691c8a175e9.png)
 One of the uploaded tiff image from the GCP to GEE.
+
+
+## IMDHistoricalDailySum.py
+
+![IMDdailysum_annual](https://user-images.githubusercontent.com/94048268/172359433-e77966e6-b8a9-4971-a238-ff327934315b.png)
+
+The script sums the input tiff daily IMD images into a single imagery which can be yearly, monthly, water year
