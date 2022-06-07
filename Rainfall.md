@@ -90,4 +90,4 @@ Note: Wateryr is from June 1st of start_yr to May 31st of end_yr.
 
 ![rainPrecipitation](https://user-images.githubusercontent.com/94048268/172366121-da1aa9f9-73b0-49d9-a66d-6949d75ebb3a.png)
 
-This script requires daily IMD rain tif images in the output folder. 
+This script requires daily IMD rain tif images in the output folder followed by the sequence IMDHistoricalGrid.py - IMDHistoricalGrid2Tif.py -IMDHistoricalTif2Daily.py. 
