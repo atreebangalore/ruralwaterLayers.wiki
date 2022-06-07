@@ -85,3 +85,9 @@ Note: Wateryr is from June 1st of start_yr to May 31st of end_yr.
 
 ![qgisSumrain](https://user-images.githubusercontent.com/94048268/172361075-d21c0a8d-2bd0-434e-a7aa-2af75b63dba5.png)
 
+
+## effPrecipitation.py
+
+![rainPrecipitation](https://user-images.githubusercontent.com/94048268/172366121-da1aa9f9-73b0-49d9-a66d-6949d75ebb3a.png)
+
+This script requires daily IMD rain tif images in the output folder. 
