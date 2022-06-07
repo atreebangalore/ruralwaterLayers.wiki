@@ -75,4 +75,4 @@ One of the uploaded tiff image from the GCP to GEE.
 
 ![IMDdailysum_annual](https://user-images.githubusercontent.com/94048268/172359433-e77966e6-b8a9-4971-a238-ff327934315b.png)
 
-The script sums the input tiff daily IMD images into a single imagery which can be yearly, monthly, water year
+The script sums the input tiff daily IMD images into a single imagery which can be yearly, monthly, water year. For summing up the images it will require daily IMD Rainfall tif from IMDHistoricalTif2Daily.py script. 
