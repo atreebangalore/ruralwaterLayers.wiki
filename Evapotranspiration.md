@@ -11,7 +11,7 @@ What each ET script performs is as follows:
 
 It downloads the SEBOP ET images from the USGS portal for the given year and month provided as arguments. This script requires wget to be installed. The monthly ET zipped and unzipped files gets stored in {Home Dir}/Data/et/sebop. The monthly data for a particular year and two digits for month (e.g. 2016 01). Monthly ET v5 data is available form 200301 to 202205 (as of now).
 
-`python Code/atree/scripts/evapotranspiration/getMonthlySEBOP.py [Year] [Month]`
+`Code/atree/scripts/evapotranspiration> python getMonthlySEBOP.py [Year] [Month]`
 
 [USGS monthly ET v5 images](https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/etav5/downloads/)
 
@@ -35,5 +35,5 @@ The SEBOP ET Global image clipped for the National Boundary extent. Make sure th
 
 The script downloads Monthly SEBOP ET images, sums the monthly raster values for the water year and clips the water year ET Raster image to National Boundary extent. The water year starts from month 06 (June) of one year to 05 (May) of next year. getWaterYrSEBOP.py will call getMonthlySEBOP.py script to download monthly images. Monthly images along with the annual year SEBOP ET image will be generated as wy{year}_india.tif.
 
-``
+`Code/atree/scripts/evapotranspiration> python getWaterYrSEBOP.py [Year]`
 
