@@ -1,6 +1,6 @@
 ## Rainfall scripts
 
-What each script performs is as follows:
+What each rainfall script performs is as follows:
 ![rainfall](https://user-images.githubusercontent.com/94048268/172371635-42cf9407-5b0c-4844-918c-10acb172efd5.png)
 
 
