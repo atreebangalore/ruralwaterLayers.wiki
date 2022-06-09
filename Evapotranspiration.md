@@ -24,6 +24,16 @@ For windows user, download EXE. file and place it in the location C:\Windows\Sys
 
 The SEBOP ET Global image clipped for the National Boundary extent. Make sure the monthly SEBOP ET image for the desired year-month is downloaded using getMonthlySEBOP.py. soi_national_boundary.shp at {Home Dir}/Data/gis is required. The zipped shape file should be unzipped and paste the sub-files individually in the gis folder. The output SEBOP ET image of getMonthlySEBOP for specified month and year located at {Home Dir}/Data/et/sebop/ in zip format will be the input for this script. 
 
-`python Code/atree/scripts/evapotranspiration/clipMonthlySEBOP.py [Year] [Month]`
+`Code/atree/scripts/evapotranspiration> python clipMonthlySEBOP.py [Year] [Month]`
 
 [India boundary shapefile](https://drive.google.com/file/d/1qF4DCwZ20z0rOZ8QD5l1i26CJNYJBpYk/view?usp=sharing)
+
+
+## getWaterYrSEBOP.py
+
+![getWtaerYrSEBOP](https://user-images.githubusercontent.com/94048268/172908403-590b2687-4669-4fc2-bea7-192cd066b9a4.png)
+
+The script downloads Monthly SEBOP ET images, sums the monthly raster values for the water year and clips the water year ET Raster image to National Boundary extent. The water year starts from month 06 (June) of one year to 05 (May) of next year. getWaterYrSEBOP.py will call getMonthlySEBOP.py script to download monthly images. Monthly images along with the annual year SEBOP ET image will be generated as wy{year}_india.tif.
+
+``
+
