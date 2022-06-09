@@ -9,7 +9,7 @@ What each ET script performs is as follows:
 
 ![getmonthSEBOP](https://user-images.githubusercontent.com/94048268/172901097-49145c62-1f5c-4e44-a636-ca7436fe3233.png)
 
-It downloads the SEBOP ET images from the USGS portal for the given year and month provided as arguments. This script requires wget to be installed. The monthly ET zipped and unzipped files gets stored in data/et/sebop. The monthly data for a particular year and two digits for month (e.g. 2016 01)
+It downloads the SEBOP ET images from the USGS portal for the given year and month provided as arguments. This script requires wget to be installed. The monthly ET zipped and unzipped files gets stored in data/et/sebop. The monthly data for a particular year and two digits for month (e.g. 2016 01). Monthly ET v5 data is available form 200301 to 202205 (as of now).
 
 `python Code/atree/scripts/evapotranspiration/getMonthlySEBOP.py [Year] [Month]`
 
