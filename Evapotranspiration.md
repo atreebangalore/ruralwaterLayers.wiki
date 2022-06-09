@@ -39,10 +39,11 @@ The script downloads Monthly SEBOP ET images, sums the monthly raster values for
 
 **Output**
 
-![et2016](https://user-images.githubusercontent.com/94048268/172910655-c789bd05-848a-4f96-a06c-8653750266d9.png)
+201601 ET SEBOP monthly image
+![et2016](https://user-images.githubusercontent.com/94048268/172912013-81629dfa-9a31-42bc-b5cf-e0a76f93cd4c.png)
 
-
+201601 ET SEBOP India monthly image
 ![et2016clipped](https://user-images.githubusercontent.com/94048268/172911462-5629ae5d-5ddd-4ddc-9239-8c330944642b.png)
 
-
+2016 ET SEBOP India annual image
 ![et2016Yearly](https://user-images.githubusercontent.com/94048268/172911674-1d8c4b08-bd90-4482-b732-36bee22201df.png)
