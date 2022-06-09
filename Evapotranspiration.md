@@ -33,7 +33,9 @@ The SEBOP ET Global image clipped for the National Boundary extent. Make sure th
 
 ![getWtaerYrSEBOP](https://user-images.githubusercontent.com/94048268/172908403-590b2687-4669-4fc2-bea7-192cd066b9a4.png)
 
-The script downloads Monthly SEBOP ET images, sums the monthly raster values for the water year and clips the water year ET Raster image to National Boundary extent. The water year starts from month 06 (June) of one year to 05 (May) of next year. getWaterYrSEBOP.py will call getMonthlySEBOP.py script to download monthly images. Monthly images along with the annual year SEBOP ET image will be generated as wy{year}_india.tif.
+The script downloads Monthly SEBOP ET images, sums the monthly raster values for the water year and clips the water year ET Raster image to National Boundary extent. The water year starts from month 06 (June) of one year to 05 (May) of next year. getWaterYrSEBOP.py will call getMonthlySEBOP.py script to download monthly images. Monthly images along with the annual year SEBOP ET image will be generated as wy{year}_india.tif. The images below are for the year 2016 of the month 01 global and then clipped to India. 
 
 `Code/atree/scripts/evapotranspiration> python getWaterYrSEBOP.py [Year]`
+
+**Output**
 
