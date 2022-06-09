@@ -8,3 +8,9 @@ What each ET script performs is as follows:
 ## getMonthlySEBOP.py
 
 ![getmonthSEBOP](https://user-images.githubusercontent.com/94048268/172901097-49145c62-1f5c-4e44-a636-ca7436fe3233.png)
+
+It downloads the SEBOP ET images from the USGS portal for the given year and month provided as arguments. This script requires wget to be installed.
+
+[USGS monthly ET v5 images](https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/etav5/downloads/)
+
+[Windows binaries of GNU Wget](https://eternallybored.org/misc/wget/)
