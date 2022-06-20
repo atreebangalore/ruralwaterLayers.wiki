@@ -48,3 +48,9 @@ The script downloads Monthly SEBOP ET images, sums the monthly raster values for
 2016 ET SEBOP India annual image
 ![et2016Yearly](https://user-images.githubusercontent.com/94048268/172911674-1d8c4b08-bd90-4482-b732-36bee22201df.png)
 
+
+## getDistrictValues.py
+
+The script helps to extract the ET SEBOP raster pixel values of every district in the chosen state for the water year of imagery. It requires state shape file to be loacated at {Home Dir}\Data\gis\{State Name}_district_boundary.shp, the shapefile should contain the field named 'DISTRICT'. The output will be individual csv files for all districts in the path Code/data/evapotranspiration/SEBOP/yearly/stats.
+
+`Code/atree/scripts/evapotranspiration> python getDistrictValues.py [state] [2019]`
