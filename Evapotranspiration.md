@@ -54,3 +54,10 @@ The script downloads Monthly SEBOP ET images, sums the monthly raster values for
 The script helps to extract the ET SEBOP raster pixel values of every district in the chosen state for the water year of imagery. It requires state shape file to be loacated at {Home Dir}\Data\gis\{State Name}_district_boundary.shp, the shapefile should contain the field named 'DISTRICT'. The output will be individual csv files for all districts in the path Code/data/evapotranspiration/SEBOP/yearly/stats.
 
 `Code/atree/scripts/evapotranspiration> python getDistrictValues.py [state] [2019]`
+
+
+## pAnnualDaytimeHrs.py
+
+![pannualDaytimehr](https://user-images.githubusercontent.com/94048268/174784353-3b386d6d-0ba6-41e0-affc-2466264f4918.png)
+
+Mean daily percentage (p) of annual daytime hours for different latitudes calculated as spatial raster with reference to the FAO Blaney-Criddle method. It requires tmax or tmin tif file from IMDHistoricalTif2Daily output as a reference to generate the skeleton of p value tif file. Blaney-Criddle method is used to determine evapotranspiration losses i.e. consumptive use of the crop. 
