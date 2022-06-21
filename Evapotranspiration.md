@@ -60,4 +60,8 @@ The script helps to extract the ET SEBOP raster pixel values of every district i
 
 ![pannualDaytimehr](https://user-images.githubusercontent.com/94048268/174784353-3b386d6d-0ba6-41e0-affc-2466264f4918.png)
 
-Mean daily percentage (p) of annual daytime hours for different latitudes calculated as spatial raster with reference to the FAO Blaney-Criddle method. It requires tmax or tmin tif file from IMDHistoricalTif2Daily output as a reference to generate the skeleton of p value tif file. Blaney-Criddle method is used to determine evapotranspiration losses i.e. consumptive use of the crop. 
+Mean daily percentage (p) of annual daytime hours for different latitudes calculated as spatial raster with reference to the FAO Blaney-Criddle method. It requires tmax or tmin tif file from IMDHistoricalTif2Daily output as a reference to generate the skeleton of p value tif file. Blaney-Criddle method is used to determine evapotranspiration losses i.e. consumptive use of the crop. The monthly p value tif files are stored in Data folder. If we use 2000 January 01 tif image to create 12 p-value images, then those 12 p-value images can be used for the years 2000 to 2014.
+
+`Code\atree\scripts\evapotranspiration\fao> python pAnnualDaytimeHrs.py [var_type] [filename]`
+
+[FAO Blaney Criddle method](https://www.fao.org/3/s2022e/s2022e07.htm#3.1.3%20blaney%20criddle%20method)
