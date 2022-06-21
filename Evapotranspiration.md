@@ -53,7 +53,7 @@ The script downloads Monthly SEBOP ET images, sums the monthly raster values for
 
 The script helps to extract the ET SEBOP raster pixel values of every district in the chosen state for the water year of imagery. It requires state shape file to be loacated at {Home Dir}\Data\gis\{State Name}_district_boundary.shp, the shapefile should contain the field named 'DISTRICT'. The output will be individual csv files for all districts in the path Code/data/evapotranspiration/SEBOP/yearly/stats.
 
-`Code/atree/scripts/evapotranspiration> python getDistrictValues.py [state] [2019]`
+`Code/atree/scripts/evapotranspiration> python getDistrictValues.py [state] [year]`
 
 
 ## pAnnualDaytimeHrs.py
@@ -65,3 +65,16 @@ Mean daily percentage (p) of annual daytime hours for different latitudes calcul
 `Code\atree\scripts\evapotranspiration\fao> python pAnnualDaytimeHrs.py [var_type] [filename]`
 
 [FAO Blaney Criddle method](https://www.fao.org/3/s2022e/s2022e07.htm#3.1.3%20blaney%20criddle%20method)
+
+
+## refCropET.py
+
+![refCropET](https://user-images.githubusercontent.com/94048268/174787190-f7023313-ae51-42ee-910e-96825aa72782.png)
+
+It calculates Reference Crop ET as per FAO This script requires p-value from pAnnualDaytimeHrs.py and mean temperature from IMDHistoricalMeanTemp.py which in-turn requires max and min IMD Temperature Imagery. 
+
+`Code/atree/scripts/evapotranspiration/fao> python refCropET.py [start_yr] [end_yr]`
+
+**Output**
+
+![refCropETOUTPUT](https://user-images.githubusercontent.com/94048268/174818143-d8f01048-0ce5-479c-a9ab-24c0480914b3.png)
