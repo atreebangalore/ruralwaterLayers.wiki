@@ -14,6 +14,8 @@ Note:
 year - water year for Image filter. (YYYY)
 state names - two letter abbreviated state names seperated by comma
 
+ex. `Code/atree/scripts/equity> python 1_getETValues.py 2018 KA,TN`
+
 ## 2_calcGiniValues.py
 
 It calculates of Gini coefficient for districts of chosen states, input is csv file of ET values, output of previous script. 
@@ -23,3 +25,5 @@ It calculates of Gini coefficient for districts of chosen states, input is csv f
 Note:
 year - water year provided in getETValues script. (YYYY)
 state names - two letter abbreviated state names seperated by comma.
+
+ex. `Code/atree/scripts/equity> python 2_calcGiniValues.py 2018 KA,TN`
