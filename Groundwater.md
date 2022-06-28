@@ -12,6 +12,7 @@ The script reads in a groundwater levels dataset and pre-processes it. Preproces
 `Code/atree/scripts/groundwater/levels> python 1_gw_preProcess.py [ST]`
 
 
+
 ## 2_gw_elevations.py
 
 It computes elevations for a point shape file of well locations. Reads in a pre-processed groundwater layer (SHP) and returns elevations of depth-to-water (above MSL) as csv and shp.
