@@ -2,7 +2,7 @@
 
 What each ET script performs is as follows:
 
-
+![groundwater](https://user-images.githubusercontent.com/94048268/176418880-16180600-7712-42b1-935c-453490d9c113.png)
 
 
 ## 1_gw_preProcess.py
@@ -36,3 +36,4 @@ It reads in a pre-processed groundwater LEVELS layer (CSV) and returns tif reads
 
 ## gw_utils.py
 
+This script includes a few functions that are used in the groundwater scripts.
